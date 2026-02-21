@@ -1,1 +1,1 @@
-export const register='http://localhost:5000/auth/register'
+export const register = `${import.meta.env.VITE_BACKEND_URL}/auth/register`

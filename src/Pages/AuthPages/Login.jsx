@@ -197,7 +197,7 @@ export default function Login() {
                 </div>
 
                 <a
-                  href={`http://localhost:5000/auth/google?userRole=${formik.values.role}`}
+                  href={`${import.meta.env.VITE_BACKEND_URL}/auth/google?userRole=${formik.values.role}`}
                   className="w-full flex items-center justify-center px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white text-sm font-bold hover:bg-white/10 transition-all active:scale-[0.98]"
                 >
                   <img src="https://www.svgrepo.com/show/475656/google-color.svg" className="h-5 w-5 mr-3" alt="Google" />

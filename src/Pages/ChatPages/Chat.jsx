@@ -71,7 +71,7 @@ export default function ChatPage() {
 
     // Socket Connection
     useEffect(() => {
-        socketRef.current = io('http://localhost:5000', { withCredentials: true });
+        socketRef.current = io(import.meta.env.VITE_BACKEND_URL, { withCredentials: true });
 
         if (currentUser?._id) {
             socketRef.current.emit('register_user', currentUser._id);

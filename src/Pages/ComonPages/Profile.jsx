@@ -314,7 +314,7 @@ export default function ProfilePage() {
                           </div>
                           <div className="px-4 lg:px-6 pb-4">
                             <p className="text-sm font-medium leading-relaxed text-zinc-300">{post.content}</p>
-                            {post.postImage && <img src={`http://localhost:5000/${post.postImage}`} className="mt-4 rounded-2xl w-full object-cover max-h-[500px]" />}
+                            {post.postImage && <img src={post.postImage} className="mt-4 rounded-2xl w-full object-cover max-h-[500px]" />}
                           </div>
                           <div className="px-4 lg:px-6 py-4 bg-black/40 flex gap-6 items-center border-t border-zinc-800/50">
                             <button onClick={() => handleLike(post.postId, post.isLiked)} className={`flex items-center gap-2 text-xs font-black transition-colors ${post.isLiked ? "text-red-500" : "text-zinc-500 hover:text-white"}`}>

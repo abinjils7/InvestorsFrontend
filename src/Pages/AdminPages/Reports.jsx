@@ -167,7 +167,7 @@ export default function Reports() {
                                     <p className="text-zinc-300 whitespace-pre-wrap leading-relaxed mb-4">{selectedReport.postObjectId?.content}</p>
                                     {selectedReport.postObjectId?.postImage && (
                                         <div className="rounded-xl overflow-hidden border border-zinc-800">
-                                            <img src={`http://localhost:5000/${selectedReport.postObjectId.postImage}`} className="w-full h-auto max-h-[400px] object-cover" />
+                                            <img src={selectedReport.postObjectId.postImage} className="w-full h-auto max-h-[400px] object-cover" />
                                         </div>
                                     )}
                                 </div>

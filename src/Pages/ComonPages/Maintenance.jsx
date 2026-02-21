@@ -8,7 +8,7 @@ export default function MaintenancePage() {
     useEffect(() => {
         const interval = setInterval(async () => {
             try {
-                const res = await fetch("http://localhost:5000/api/maintenance-status", {
+                const res = await fetch(`${import.meta.env.VITE_BACKEND_URL}/api/maintenance-status`, {
                     credentials: "include",
                 });
                 const data = await res.json();

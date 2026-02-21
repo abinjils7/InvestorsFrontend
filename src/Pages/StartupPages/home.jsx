@@ -353,7 +353,7 @@ export default function HomePage() {
 
                       {post.postImage && (
                         <div className="mt-2 rounded-[24px] overflow-hidden border border-zinc-800 bg-[#121212]">
-                          <img src={`http://localhost:5000/${post.postImage}`} className="w-full h-auto object-cover max-h-[500px]" alt="Post" />
+                          <img src={post.postImage} className="w-full h-auto object-cover max-h-[500px]" alt="Post" />
                         </div>
                       )}
 

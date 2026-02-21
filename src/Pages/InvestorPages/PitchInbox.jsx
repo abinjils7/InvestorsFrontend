@@ -92,7 +92,7 @@ export default function PitchInbox() {
                                     {/* Video Section */}
                                     <div className="w-2/5 bg-black relative border-r border-zinc-800 flex-shrink-0">
                                         <video
-                                            src={`http://localhost:5000/${pitch.pitchVideoUrl}`}
+                                            src={pitch.pitchVideoUrl}
                                             controls
                                             className="w-full h-full object-cover"
                                         />
